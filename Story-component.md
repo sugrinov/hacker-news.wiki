@@ -1,0 +1,1 @@
+* Used to display item component with full details (including comments)
