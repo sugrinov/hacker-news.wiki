@@ -1,0 +1,2 @@
+* Used for caching http requests so there is no need for constantly sending a request to the server
+* `top stories component`, `common stories component` as well as `user component` still make requests since there can be newer stories available and it would make no sense to cache them.
