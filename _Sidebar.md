@@ -10,8 +10,8 @@
   * [User info](https://github.com/sugrinov/hacker-news/wiki/User-info-component)
 
 * Services
-  * [Error handling service](https://github.com/sugrinov/hacker-news/wiki/Error-handling-service)
-  * [Route guard service](https://github.com/sugrinov/hacker-news/wiki/Route-guard-service)
+  * [Error handling](https://github.com/sugrinov/hacker-news/wiki/Error-handling-service)
+  * [Route guard](https://github.com/sugrinov/hacker-news/wiki/Route-guard-service)
 
 * Interceptors
   * [Cache interceptor](https://github.com/sugrinov/hacker-news/wiki/Cache-interceptor)
