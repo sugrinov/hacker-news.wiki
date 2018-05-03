@@ -1,6 +1,17 @@
 * Components
-  * Component 1
+  * App
+  * Comment
+  * Common stories
+  * Top stories
+  * Item
+  * Pages
+  * Story
+  * Submissions
+  * User info
+
 * Services
-  * Service 1
+  * Error handling service
+  * Route guard service
+
 * Interceptors
-  * Interceptor 1
+  * Cache interceptor
